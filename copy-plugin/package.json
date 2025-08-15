@@ -1,0 +1,29 @@
+{
+  "name": "webpack-sample",
+  "private": true,
+  "scripts": {
+    "build": "webpack --mode production",
+    "start": "webpack-dev-server --mode development --open"
+  },
+  "dependencies": {
+    "@arcgis/coding-components": "~4.33.0",
+    "@arcgis/core": "~4.33.0",
+    "@arcgis/map-components": "~4.33.0",
+    "@esri/calcite-components": "^3.2.1"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^13.0.1",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "lodash-es": "^4.17.21",
+    "mini-css-extract-plugin": "^2.9.2",
+    "resolve-pkg": "^2.0.0",
+    "source-map-loader": "^5.0.0",
+    "style-loader": "4.0.0",
+    "terser-webpack-plugin": "^5.3.14",
+    "tslib": "^2.8.1",
+    "webpack": "^5.99.9",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  }
+}
